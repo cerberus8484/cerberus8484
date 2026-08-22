@@ -1,14 +1,8 @@
-<!--
-  GitHub-Profil-README für cerberus8484 (Repo muss exakt "cerberus8484" heißen).
-  Layout über HTML-<table> (GitHub rendert Tabellen) → 2-Spalten-Raster für Projekte.
-  Hinweis: GitHub entfernt CSS — keine Hintergrund-/Rahmen-Karten möglich, nur Struktur.
--->
-
 <h1 align="center">Thorsten Jäger</h1>
 
 <p align="center">
-  <b>Security Automation · SOC Engineering · Detection Content</b><br>
-  <sub>Praktische Open-Source-Tools für SOC-Analysten, Detection Engineering und resiliente IT.</sub>
+  <b>SOC Analyst · Detection Engineering · Security Automation</b><br>
+  <sub>SOC-Analyst · Detection Engineering · Sicherheitsautomatisierung</sub>
 </p>
 
 <p align="center">
@@ -18,100 +12,54 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+  <img src="https://img.shields.io/badge/QRadar-00599C?style=flat-square">
+  <img src="https://img.shields.io/badge/Wazuh-3268C4?style=flat-square&logo=wazuh&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Wazuh-3268C4?style=flat-square&logo=wazuh&logoColor=white">
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white">
 </p>
 
 ---
 
-## 🚀 Projekte
+## About me / Über mich
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**EN:** SOC analyst and IT specialist with 11+ years of hands-on experience across Windows
+and Linux administration, infrastructure, incident management, SIEM detection engineering,
+threat hunting, and incident handling. I build practical, self-hosted open-source tools that
+help analysts investigate, correlate evidence, and improve detection quality.
 
-### 🛡️ [Nexora SOC](https://github.com/cerberus8484/SOC-Orchestrator)
+**DE:** SOC-Analyst und IT-Spezialist mit über elf Jahren praktischer Erfahrung in
+Windows-/Linux-Administration, Infrastruktur, Incident Management, SIEM Detection Engineering,
+Threat Hunting und Incident Handling. Ich entwickle praxisnahe, self-hosted Open-Source-Tools,
+die Analysten bei Investigation, Evidence-Korrelation und besserer Detection-Qualität
+unterstützen.
 
-Self-hosted **SOC-Orchestrierungsplattform** für Tier 1–3: Incident-Tickets,
-MITRE-gemapptes Threat Hunting, Evidence & Chain-of-Custody, Threat-Intel-Anreicherung
-und **KI-Triage mit Human-Approval** auf Wazuh-Telemetrie.
+## Focus / Schwerpunkte
 
-> Konsumiert SIEM-Daten — **kein** SIEM-/EDR-Ersatz.
+| English | Deutsch |
+| --- | --- |
+| SOC operations, triage, and incident response | SOC Operations, Triage und Incident Response |
+| Detection engineering, tuning, and false-positive reduction | Detection Engineering, Tuning und False-Positive-Reduktion |
+| SIEM use cases and MITRE ATT&CK mapping | SIEM Use Cases und MITRE-ATT&CK-Mapping |
+| Threat hunting and evidence-driven investigations | Threat Hunting und evidenzbasierte Investigation |
+| Windows/Linux infrastructure, virtualization, and secure networks | Windows-/Linux-Infrastruktur, Virtualisierung und sichere Netzwerke |
+| Security automation, APIs, CI/CD, and self-hosted platforms | Security Automation, APIs, CI/CD und self-hosted Plattformen |
 
-`React` · `TypeScript` · `Node` · `PostgreSQL` · `Docker`
+## Featured projects / Ausgewählte Projekte
 
-</td>
-<td width="50%" valign="top">
+| Project | Description |
+| --- | --- |
+| 🛡️ [Nexora SOC](https://github.com/cerberus8484/NEXORA-SOC-Prototyp) | **EN:** Self-hosted SOC orchestration prototype for incident handling, evidence, threat hunting, and analyst-assisted triage. **DE:** Self-hosted SOC-Orchestrierungsprototyp für Incident Handling, Evidence, Threat Hunting und Analysten-Triage. |
+| 📡 [SIEM-Rules](https://github.com/cerberus8484/SIEM-Rules) | **EN:** Detection content for Wazuh, QRadar, Splunk, and Google SecOps. **DE:** Detection Content für Wazuh, QRadar, Splunk und Google SecOps. |
+| 💾 [OpenSourceBackup](https://github.com/cerberus8484/opensourcebackup) | **EN:** Backup control plane focused on proving recoverability. **DE:** Backup Control Plane mit Fokus auf nachweisbare Wiederherstellbarkeit. |
+| 🔎 [OpenThreadTriage](https://github.com/cerberus8484/OpenThreadTriage) | **EN:** Local security triage and threat-hunting tool with an evidence chain. **DE:** Lokales Security-Triage- und Threat-Hunting-Tool mit Beweiskette. |
 
-### 📡 [SIEM-Rules](https://github.com/cerberus8484/SIEM-Rules)
+## Technology / Technologie
 
-**Detection-Engineering-Content** — kuratierte Erkennungsregeln für
-**Wazuh, QRadar, Splunk und Google SecOps**. Plattformübergreifend,
-praxisorientiert.
-
-`Detection` · `Multi-SIEM`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💾 [OpenSourceBackup](https://github.com/cerberus8484/opensourcebackup)
-
-**Backup Control Plane für 100+ Systeme** — Fokus auf dem **Nachweis der
-Wiederherstellbarkeit**, nicht nur dem Erstellen von Backups: Verifikation,
-Retention, operative Sichtbarkeit.
-
-`Go` · `PostgreSQL` · `React`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [OpenThreadTriage](https://github.com/cerberus8484/OpenThreadTriage)
-
-Lokales **Security-Triage- & Threat-Hunting-Tool** — Findings mit
-vollständiger **Beweiskette** (Rohdaten → Check → Regel → Confidence).
-Triage, kein AV/EDR-Ersatz.
-
-`Python`
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 Schwerpunkte
-
-- SOC Operations & Incident Response
-- Detection Engineering (Wazuh · QRadar · Splunk · SecOps)
-- Security Automation & SOAR
-- Evidence-Korrelation & Chain-of-Custody
-- Lokale / KI-gestützte Investigation
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 Currently Building
-
-- **Nexora SOC** — Analyst-Workbench & KI-Triage
-- **SIEM-Rules** — Detection-Content + Validierung
-- **OpenSourceBackup** — Restore-Assurance-Workflows
-
-</td>
-</tr>
-</table>
+`QRadar` · `Wazuh` · `Security Onion` · `MITRE ATT&CK` · `Windows Server` · `Active Directory` · `Linux` · `Proxmox VE` · `VMware ESXi` · `Hyper-V` · `OPNsense` · `Python` · `JavaScript` · `TypeScript` · `Node.js` · `REST APIs` · `Docker` · `GitHub Actions` · `CI/CD` · `OAuth 2`
 
 <p align="center">
-  <sub>Open-Source-Security-Portfolio · Detection · Automation · Recoverability</sub>
+  <sub>Open-source security portfolio · Detection · Automation · Resilience</sub>
 </p>
